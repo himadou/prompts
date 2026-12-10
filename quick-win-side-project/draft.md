@@ -52,46 +52,58 @@ Public data sources:
 Already explored ideas: name · problem · payer · status (proposed, rejected, tested, selling, abandoned) · reason · date. Don't propose them again or a variant (same payer, problem and way of creating the gain), and don't spend searches on them. A rejected or abandoned idea may return, labelled **revisited**, only if a fact dated after its exploration removes its blocking reason.
 
 ```already_explored_ideas
-C1 devis follow-up and acceptance tracker · quotes abandoned by patients, practice owner recovers revenue · dental practices 1–49 employees, Doubs · rejected (near-miss, on watch list) · attack 1 Weakened (LaFraise 1,200+ users, Doctolib Pro, Dental Pilote, Julie); criterion 1 and gain-in-30-days Unverified; CNIL consent friction on patient messaging; template-only version Fatal on attack 6 · 2026-11-13
-C2 DUERP / compliance kit · yearly risk-assessment update · dental practices · rejected · criterion 2 Failed (no yearly update under 11 employees); attack 1 (free INRS OiRA tool) · 2026-11-13
-C3 lab dunning of late-paying dentists · lab receivables · dental labs · rejected · criterion 1 Unverified (advocacy claim only) · 2026-11-13
-E-invoicing reception kit · incoming invoices from 1 Sept 2026 · dental practices · rejected · attack 5 (dated rollout, vendor bundling) · 2026-11-13
-CCN IDCC 1619 salary calculator · salary grid lookup · dental practices · rejected · criterion 2 (one-off check) · 2026-11-13
-No-show deposits · missed appointments · dental practices · rejected · attack 1 (already in Doctolib Pro and others) · 2026-11-13
+Relance de devis dentaires (calculateur + kit) · unsigned quotes lose revenue · cabinets dentaires (1–9 employees) · rejected · criterion 1: no French direct spend found; criterion 7: health data, no documented PMS export · 2026-11-13
+Simulateur déremboursement 2027 · cotisation rise after decree 2026-809 · individuals · rejected · free comparators (Crowded), contrats responsables leave RAC unchanged · 2026-11-13
+Suivi radioprotection (CBCT) · missed periodic controls found by ASN · cabinets with CBCT · rejected · criterion 1: no money gain shown, no service price found · 2026-11-13
+Preuve d'origine / traçabilité prothèses · import competition, DGCCRF origin claims · laboratoires de prothèses · rejected · criterion 1 unverified; criterion 6 risk · 2026-11-13
+Réception facture électronique · 1 Sept 2026 obligation · cabinets dentaires · rejected (scan) · crowded, free or cheap platforms · 2026-11-13
+DUERP cabinet dentaire · annual risk document · cabinets with employees · rejected (scan) · free INRS/OiRA tool · 2026-11-13
+Aides installation/maintien (CAICD/CAMCD) · unclaimed aids · dentists in très sous-dotées zones · rejected (scan) · criterion 2: one-off or 3-year contracts · 2026-11-13
 ```
 
 Run memory, written by past runs:
 
 ```verified_facts
-Decree 2026-809: ticket modérateur 50–60 % from 1 Jan 2027 (Assurance maladie share 40–50 % vs 60 %) · selectra.info, caducee.net · secondary · 2026-11-13 · re-check 2026-12-15
-Reimbursement rate not yet fixed as of 22 Oct 2026 · selectra.info · secondary · 2026-11-13 · re-check 2026-12-01
-LaFraise: 1,200+ practitioners, +250/month, target 5,000 by end 2026 (vendor claim) · lessentieldeleco.fr · secondary · 2026-11-13 · re-check 2027-02-01
-LaFraise "+24 % acceptance" · same article · weak (vendor claim) · 2026-11-13 · re-check 2027-02-01
-Santéclair 2014 study: 38 % no treatment after 1 year, 17.6 % partial, 42.6 % full · Quotidien du Médecin · secondary (dated) · 2026-11-13 · not time-sensitive
-CNIL: SMS/email prospection to individuals needs prior consent; page updated 10 June 2026 · cnil.fr · primary · 2026-11-13 · re-check 2027-06-10
-Dental reminder messages must not reveal the care · donneespersonnelles.fr · weak · 2026-11-13 · re-check 2027-06-10
-Doctolib Pro lists quote and treatment-plan follow-up · indy.fr · weak · 2026-11-13 · re-check 2027-03-01
-Agency figures (Kolonell: 45–100 k€ bespoke software, SEO retainers) · weak · illustrative only · do not reuse
+Décret 2026-809: ticket modérateur dentaire 35–45% → 50–60% on 2027-01-01 (final UNCAM rate not confirmed) · journaldeleconomie.fr/?p=49005; questions.assemblee-nationale.fr · secondary · 2026-11-13 · 2027-02-13
+Contrats responsables cover the ticket modérateur, so patient RAC unchanged at tariff · selectra.info (dentaire-2027-taux-uncam) · secondary · 2026-11-13 · 2027-05-13
+Mutuelle premiums expected +3–5% in 2027 · economiematin.fr/?p=230433 · weak · 2026-11-13 · 2027-02-13
+E-invoice reception obligatory 2026-09-01 for dentists; emission 2027-09-01 · macsf.fr; shine.fr · secondary · 2026-11-13 · 2027-05-13
+Keobiz e-invoice accounting pack from €89 excl. VAT/month · keobiz.fr/metier/facturation-electronique-dentiste · weak (vendor, asked price) · 2026-11-13 · 2027-02-13
+INRS/OiRA free risk-assessment tool for cabinets dentaires · inrs.fr · primary · 2026-11-13 · 2027-05-13
+~30% of prostheses fitted in France are foreign-made (UNPPD claim) · questions.assemblee-nationale.fr (QE 17400) · weak · 2026-11-13 · 2027-11-13
+2,695 prosthesis labs, 88% under 10 employees · cidj.com/metiers/prothesiste-dentaire · secondary · 2026-11-13 · 2027-11-13
+DGCCRF: 12 manufacturers misused "Fabriquée en France" · economie.gouv.fr (DGCCRF) · primary · 2026-11-13 · 2027-05-13
+Aid amounts: CAICD €25,000 (5 years); CAMCD €3,000–4,000/year (3 years); some regions higher · regional ARS/PAPS contract texts · primary · 2026-11-13 · 2027-05-13
+US follow-up tools: Weave from $199/month; The Dental App $699/month · ustechautomations.com comparison · weak (asked, not paid) · 2026-11-13 · 2027-02-13
+Besançon: 83 liberal chirurgiens-dentistes in Ameli directory · annuairesante.ameli.fr · primary · 2026-11-13 · 2027-11-13
+ASN 2026 inspection: CBCT installed 2017, no annual audit of internal controls until 2026 · annual-report.asn.fr INSNP-LYO-2026-0514 · primary · 2026-11-13 · 2027-05-13
+Visiodent: Cegedim Santé since Feb 2024, ~6,000 dentists · lonasante.com · weak · 2026-11-13 · 2027-11-13
 ```
 
 ```coverage_log
-Emerging source: reimbursement cut 2027 · interacting party: mutuelles/patients · C1 · 2026-11-13
-Emerging source: 100% santé quotes · none · C1 · 2026-11-13
-Emerging source: AI-devis vendors · none · C1 contested · 2026-11-13
-Emerging source: compliance (DUERP) · none · C2 · 2026-11-13
-Emerging source: lab payment delays · dental labs · C3 · 2026-11-13
-Emerging source: e-invoicing reception · none · dry · 2026-11-13
-Emerging source: orphaned customers (vendor shutdown) · none · dry · 2026-11-13
-Emerging source: tiers-payant rejects (NOEMIE/ARL/RSP) · CPAM · dry (no dentist-specific loss figure) · 2026-11-13
-Not reached: Doubs counts (RPPS/ONCD), prosthetic lab-order tracking, hygiene/stérilisation traceability
+e-invoicing reception · Recent change · accountants / platforms · dry (crowded, free options) · 2026-11-13
+AMO cut 2027 (décret 2026-809) · Recent change · mutuelles / comparators · dry for dentist payers; patients crowded · 2026-11-13
+Unsigned-quote follow-up · Arbitrage · PMS vendors · candidate (rejected at pre-check) · 2026-11-13
+Risk-assessment document · Operations · INRS · dry (free OiRA) · 2026-11-13
+Radiology compliance · Operations · radiation-protection providers · candidate (rejected) · 2026-11-13
+Prosthesis origin and traceability · Unexpected payer · prosthesis labs · candidate (rejected) · 2026-11-13
+Installation and maintenance aids · Budget waste · ARS / CPAM · dry (recurrence) · 2026-11-13
+No-show reminders · Operations · Doctolib · dry (widespread) · 2026-11-13
+AI phone answering / secretariat · Workaround · telephony vendors · dry (crowded) · 2026-11-13
+PMS orphaned customers (Julie→JULiA, Sopro discontinuations) · Orphaned customers · software vendors · not reached · 2026-11-13
+Data portability / expiring moats · Expiring moats · none · not reached · 2026-11-13
 ```
 
 ```watch_list
-C1 rescoped as CSV-based pending-quote report (no patient messaging) · blocked by unverified French acceptance and gain figures, and by software overlap · needs a verified figure plus a check that Julie, Desmos, LOGOSw and Visiodent lack a pending-quote export · check by 2027-02-01 (after the January reimbursement cut)
+Unsigned-quote follow-up · no French direct spend; no documented PMS export; health data · French vendor price or ≥3 cabinets accepting a paid pilot; documented export; dentist-hosted run · 2027-02-13
+Code de déontologie reform (advertising) · ministry validated, not adopted (ONCD Lettre 231) · publication of the decree opens compliant marketing demand · 2027-02-13
+Décret 2026-809 final rate and Conseil d'État challenge · rate and outcome unconfirmed · confirmed rate plus sized no-complementary segment · 2027-01-15
+Prosthesis origin reform (QE Feb 2026) · only proposed · adopted rule requiring real manufacturing country on the traceability sheet · 2027-05-13
+E-invoice emission for small suppliers (labs) · 2027-09-01 · labs shop for tools in 2027 · 2027-05-13
 ```
 
 ```process_stats
-2026-11-13 · v2.1 · approx. searches: Step 1 about 8, Step 2 about 16–20, Step 3 about 16, last batches 12 (exact counts lost at context reset) · candidates opened 3 (+3 discarded at scan) · rejections: criterion 1 ×1 (C3), criterion 2 ×1 (C2), attack 1 ×1 (C2, plus C1 Weakened) · steps cut: Steps 5, 6 and 7 not run in full; no field verification
+2026-11-13 · v2.1 · searches: step0=0, step1=8, step2=15, step3=6, steps4–7=0 · candidates opened: 4 (+5 rejected at scan) · rejections: criterion 1 ×4, criterion 7 ×1, criterion 2 ×1 (scan), attacks: none run · steps cut: attacks 1–8, offer, step 7 recheck, English attack-1 search, 6 derivation searches, 1 step 2 search
 ```
 
 Field results, written by the person only:
@@ -268,22 +280,48 @@ Use the lowest tier at which the paid product works.
 ## Hard criteria
 
 1. **Money:** find a proof that people pay to solve the problem. This list is not exhaustive:
-- staff are paid to do the job/task
-- outsourced job/task
-- documented price
-- paid comparable solution
-- a public price of a comparable product or service; 
-- paid job adverts for the task
-- Frankenstein Workarounds
-- Pre-Orders & Deposits
-- Paid Pilots / Consulting
-- Active Search & Ad Spend
-- Internal Headcount / Budget Allocation
-- High-Friction DIY Hacks
-- Angry Reviews of Competitors
-- Searching for alternatives
-- Consultant
-- Any other way that show a purchase.
+
+<evidence_classes>
+Search for evidence that people already pay to solve this problem. Group every finding into one of three evidence classes, from strongest to weakest: Direct spend, Effort spent, and Indirect signals. Use these exact names and do not invent other grouping labels.
+</evidence_classes>
+
+<direct_spend>
+Direct spend means money is visibly being paid for this problem today. Look for:
+- Job postings for staff paid to perform the task manually
+- Salary or headcount benchmarks for the role doing the task
+- Outsourcing, agency or freelancer listings and rates for the task
+- Consultants or firms that sell this service, with public rates
+- Public pricing, including pricing tiers, of comparable products or services
+- Case studies or testimonials naming paying customers of comparable solutions
+- Paid ads, sponsored results or competitor paid search spend for comparable solutions
+</direct_spend>
+
+<effort_spent>
+Effort spent means people invest time or frustration but may not yet have a budget. Look for:
+- Documented Frankenstein workarounds or manual DIY hacks in forums, blogs or GitHub, with estimated hours converted to money
+- Explicit searches or forum threads asking for paid alternatives
+- Reviews and public complaints about existing paid competitors that mention price, switching or paying more
+</effort_spent>
+
+<indirect_signals>
+Indirect signals suggest willingness to pay but do not prove it. Look for:
+- Quantified cost of inaction, such as documented fines, revenue loss, labor hours wasted or churn
+- Analogous markets where a similar problem already has paid solutions
+</indirect_signals>
+
+<counter_evidence>
+Also search for evidence against willingness to pay: free or cheap substitutes that satisfy users, competitors that failed or exited and why, and markets where people complain but do not pay.
+</counter_evidence>
+
+<buyer_context>
+Identify the likely buyer and budget owner, and note whether they are the same person as the user.
+</buyer_context>
+
+<reporting_rules>
+For each item, report: found or not found, number of independent cases, price or rate range, source URL and date, and confidence (high, medium or low). Do not infer private information such as internal headcount or contracts; report only what a public source shows. If you find nothing for an item, write "no evidence found" instead of guessing. Do not use the word "verified" unless the source itself states it.
+
+Finish with a verdict of strong, weak or insufficient evidence, based mainly on how many Direct spend items were actually found, and list what would be needed to raise the confidence.
+</reporting_rules>
 
 2. **Recurrence:** at least yearly, and it survives the first fix.
 3. **Act now:** live, or recurring within 90 days.

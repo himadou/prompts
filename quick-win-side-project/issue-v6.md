@@ -246,6 +246,7 @@ Use the lowest tier at which the paid product works.
 ## Hard criteria
 
 1. **Money:** find a proof that people pay to solve the problem. This list is not exhaustive:
+
 - staff are paid to do the job/task
 - outsourced job/task
 - documented price
@@ -261,8 +262,14 @@ Use the lowest tier at which the paid product works.
 - Angry Reviews of Competitors
 - Searching for alternatives
 - Consultant
-- Any other way that show a purchase.
-
+- Quantified cost of inaction (revenue loss, or labor hours wasted)
+- Explicit search or forum threads asking for paid alternatives
+- Public complaints about competitors that mention price, switching or paying more
+- massive pain
+- Lost revenue from missed events: no-shows, missed calls, abandoned quotes, lapsed customers, empty slots. The owner can count them.
+- Money owed but not collected: unpaid invoices, late payments, unbilled work, forgotten extras. Each has a euro amount attached.
+- Money spent that could be lower: supplier prices, energy contracts, insurance, subscriptions, wasted stock, returns. These appear on bills or bank statements.
+- Money left on the table by rules: missed subsidies, tax credits, reimbursements or rebates the business is entitled to but doesn’t claim. These are often large, and the amount is calculable.
 2. **Recurrence:** at least yearly, and it survives the first fix.
 3. **Act now:** live, or recurring within 90 days.
 4. **Access:** most prospects are reachable through channels the prospecting rules allow, and the payer signs without long procurement. Public bodies qualify only below the procurement threshold that applies, verified in Pre-check.
